@@ -1,0 +1,13 @@
+Esta es una cuenta en la cual podremos compartir información variada, no es una pagina que va a enseñar hacer una maldad, hacer daño a las Pc de las personas buenas, de los pobres, indigentes o trabajadores que luchan para ganar sus cosas... esto es para regularizar la igualdad social, para que seamos reconocidos como ciudadanos, para luchas contra las oposiciones, contra las trabas que nos ponen los de la alta saciedad o el gobierno...
+Si quieres hacer daño, pues no estas en el lugar indicado.
+Si yo personalmente descubro que están usando esta información para causar daños, lo voy a perseguir, voy a hacer de su vida informática una mierda, y le aseguro que se van a arrepentir...
+Acá solo estamos los buenos, los que queremos el bien para esta humanidad que esta siendo controlada...
+
+Consejos: 
+1- Trabaja en la oscuridad para que cuando salgas en la luz se vea tu prosperidad.
+2- Fé em Deus e pé na tabua.
+3- Dedícale tiempo, líbrate de toda distracción, concéntrate, entraras en un mundo en el cual si no te sabes mover mueres.
+4-Practica algún ejercicio, en especial algun arte marcial, te relajará la mente y  seras mas libre e inspirado.
+
+Y a trabajar duro, compartan información, experiencias, así no se lleva a la decaída de la página.
+Es por mi, es por ti, es por nosotros, es por el mundo...
